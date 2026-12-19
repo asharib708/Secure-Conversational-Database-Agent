@@ -1,0 +1,30 @@
+# secrets
+.env
+**/.env
+*.secret
+.secret
+**/.secret
+
+# python
+__pycache__/
+**/__pycache__/
+*.pyc
+.venv/
+**/.venv/
+.pytest_cache/
+**/.pytest_cache/
+
+# runtime data (app DB, demo DB, encryption key)
+backend/data/
+dbpilot/backend/data/
+
+# node
+node_modules/
+**/node_modules/
+frontend/dist/
+dbpilot/frontend/dist/
+
+# misc
+*.log
+.DS_Store
+Thumbs.db
